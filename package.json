@@ -1,0 +1,8 @@
+{
+  "name": "ai-director-landing",
+  "version": "1.0.0",
+  "description": "AI Director - 16 Agent Content Creation Team",
+  "scripts": {
+    "start": "npx serve"
+  }
+}
